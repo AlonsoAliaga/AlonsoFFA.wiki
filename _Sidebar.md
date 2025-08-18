@@ -13,6 +13,6 @@
 ## Features
 + [Features list](https://alonsoaliaga.com/AlonsoFFA/)
 ## Plugin stats
-+ [bStats](https://bstats.org/plugin/bukkit/AlonsoFFA/8885)
++ [bStats](https://bstats.org/plugin/bukkit/AlonsoFFA/26965)
 ## Developer API
 + [DeveloperAPI](https://github.com/AlonsoAliaga/AlonsoFFA/wiki/AlonsoFFAAPI)
