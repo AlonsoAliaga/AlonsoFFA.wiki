@@ -17,6 +17,6 @@ That's why I decided to rebrand the new version as **AlonsoFFA**, so people know
 **AlonsoFFA** has the same basic features of **AlonsoPvP** with some additions/modifications.\
 **This is the chart comparing the both plugins:**
 
-![Comparison chart](https://docs.google.com/drawings/d/e/2PACX-1vRq-RNnQEI7D_P16KyIgQhS4XcSHJLAXAn9Lg1DaNpC53hxwD4l6eh1BEV615b_LBGypE1vBPDinbIJ/pub?)
+![Comparison chart](https://docs.google.com/drawings/d/e/2PACX-1vRq-RNnQEI7D_P16KyIgQhS4XcSHJLAXAn9Lg1DaNpC53hxwD4l6eh1BEV615b_LBGypE1vBPDinbIJ/pub?w)
 
 💡**In few words,** AlonsoFFA is an enhanced version and will most likely receive more updates/addons.
