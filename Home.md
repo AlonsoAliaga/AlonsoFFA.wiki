@@ -9,6 +9,7 @@ The Ultimate FFA plugin you'll need.
 ## Resources
 - [Spigot resource](https://www.spigotmc.org/resources/x/)
 - [Issue tracker](https://github.com/AlonsoAliaga/AlonsoFFA/issues)
+- [Migrate from AlonsoPvP](https://github.com/AlonsoAliaga/AlonsoFFA/wiki/Migrate-from-AlonsoPvP)
 - [Donate](https://alonsoaliaga.com/donate)
 - [bStats](https://bstats.org/plugin/bukkit/AlonsoFFA)
 - [DeveloperAPI](https://github.com/AlonsoAliaga/AlonsoFFA/wiki/AlonsoFFAAPI)
