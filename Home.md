@@ -3,8 +3,8 @@
 ![Logo](https://i.imgur.com/SGmRqMB.png)
 
 # AlonsoFFA
-Add a new gamemode to your servers similar to the one in the well-known network!.\
-The Ultimate FFA plugin you'll need.
+Add a new gamemode to your servers similar to the one in the well-known network.\
+The Ultimate FFA plugin you'll need in your server!
 
 ## Resources
 - [Spigot resource](https://www.spigotmc.org/resources/x/)
