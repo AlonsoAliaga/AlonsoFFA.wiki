@@ -23,7 +23,7 @@ There is only one command: **/alonsoffa**\
 **Permission:** alonsoffa.admin
 
 ### /alonsoffa togglescoreboard
-**Description:** Toggle player scoreboard in game. (Won't view scoreboard from AlonsoFFA plugin)\
+**Description:** Toggle player scoreboard in game. (Scoreboard from AlonsoFFA plugin)\
 **Permission:** alonsoffa.scoreboard
 
 ### /alonsoffa kits
@@ -71,11 +71,13 @@ There is only one command: **/alonsoffa**\
 **Permission:** alonsoffa.admin
 
 ### /alonsoffa lastkit
-**Description:** Select the last kit of the player (with last checkpoint) if available. Otherwise, it sends an error message or opens a gui.\
+**Description:** Select the last kit of the player (with last checkpoint) if available.\
+Otherwise, it sends an error message or opens a gui.\
 **Permission:** alonsoffa.lastkit
 
 ### /alonsoffa lastkit \<player>
-**Description:** Select the last kit of the player (with last checkpoint) if available. Otherwise, it sends an error message or opens a gui.\
+**Description:** Select the last kit of the player (with last checkpoint) if available.\
+Otherwise, it sends an error message or opens a gui.\
 **Permission:** alonsoffa.admin
 
 ### /alonsoffa reload
