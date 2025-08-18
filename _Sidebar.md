@@ -2,6 +2,7 @@
 + [Resource](https://alonsoaliaga.com/AlonsoFFA/)
 ## AlonsoPvP
 + [Migrating from AlonsoPvP](https://github.com/AlonsoAliaga/AlonsoFFA/wiki/Migrate-from-AlonsoPvP)
++ [AlonsoPvP vs AlonsoFFA](https://github.com/AlonsoAliaga/AlonsoFFA/wiki/AlonsoPvP-vs-AlonsoFFA)
 ## Getting started
 + [Commands](https://github.com/AlonsoAliaga/AlonsoFFA/wiki/Commands)
 + [Placeholders](https://github.com/AlonsoAliaga/AlonsoFFA/wiki/Placeholders)
