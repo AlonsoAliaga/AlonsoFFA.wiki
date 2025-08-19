@@ -2,5 +2,45 @@
 ### 💡 More information about this can be found on: [AlonsoPvP vs AlonsoFFA](https://github.com/AlonsoAliaga/AlonsoFFA/wiki/AlonsoPvP-vs-AlonsoFFA).
 
 ## Migrating from AlonsoPvP
+AlonsoPvP and AlonsoFFA have some kind of compatibility, however some changes are necessary.
+
+In order to migrate from AlonsoPvP to AlonsoFFA without issues follow the next\
+steps without skipping any step.
+
+> ⚠️ **Reminder: Keep the server off when following this guide.**
+
+## 1️⃣ Backup AlonsoPvP folder
+Just in case something goes wrong, make a backup of your current AlonsoPvP folder.\
+It's located in `/plugins/AonsoPvP/`, just make a copy of the whole folder.
+## 2️⃣ Rename one to AlonsoFFA
+Rename the original or the copy folder to `AlonsoFFA`
+## 3️⃣ Using [AlonsoLeaderboards](https://alonsoaliaga.com/AlonsoLeaderboards)?
+Our plugin AlonsoLeaderboards is compatible with AlonsoFFA too, however, some changes\
+must be done in order to recognize the new leaderboards provided by the new plugin.
+
+Open `/plugins/AlonsoLeaderboards/` folder and do the following:
++ If a file is named `apvp-xyz`, rename it to `affa-xyz`
++ Search inside those files too and rename them too.
++ **💡 There shoudn't be files as AlonsoPvP/AlonsoFFA have native support.**
+
+Open `plugin/AlonsoLeaderboards/customize/` folder if exists:
++ If a file is named `apvp-xyz`, rename it to `affa-xyz`
++ Search inside those files too and rename them too.
+
+> ⚠️ **If it is `alonsopvp-xyz`, rename it to `alonsoffa-xyz`.**
+## 4️⃣ Open config.yml
+It's not necessary to update config.yml content but it's highly recommended,\
+so your players and you, don't get confused by `AlonsoPvP` and `alonsopvp` in game.
+
+Some changes that are suggested are:
++ 
+## 5️⃣ Delete AlonsoPvP.jar
+You can safely delete AlonsoPvP jar file from `/plugins/` folder.
+## 6️⃣ Install AlonsoFFA.jar
+Download [AlonsoFFA](https://alonsoaliaga.com/AlonsoFFA) and copy it to `/plugins/` folder.
+## 7️⃣
+## 8️⃣
+## 9️⃣
+## 🔟
 
 _Work in progress._
