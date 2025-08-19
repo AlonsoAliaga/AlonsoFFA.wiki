@@ -1,5 +1,5 @@
 # Leaderboards
-You can add leaderboards from AlonsoPvP if you install [**AlonsoLeaderboards**](https://www.spigotmc.org/resources/84267/)\
+You can add leaderboards from AlonsoFFA if you install [**AlonsoLeaderboards**](https://www.spigotmc.org/resources/84267/)\
 \
 **To create leaderboard please read guide from AlonsoLeaderboards [HERE](https://github.com/AlonsoAliaga/AlonsoLeaderboards/wiki/How-to-place-leaderboards)**
 
