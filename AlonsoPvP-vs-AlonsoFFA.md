@@ -15,7 +15,7 @@ That's why I decided to rebrand the new version as **AlonsoFFA**, so people know
 **TL;DR:** AlonsoFFA is basically an enhanced version of AlonsoPvP.
 # Comparison between AlonsoPvP and AlonsoFFA 💡
 **AlonsoFFA** has the same basic features of **AlonsoPvP** with some additions/modifications.\
-**This is the chart comparing the both plugins:**
+**This is the chart comparing both plugins:**
 
 ![Comparison chart](https://docs.google.com/drawings/d/e/2PACX-1vRq-RNnQEI7D_P16KyIgQhS4XcSHJLAXAn9Lg1DaNpC53hxwD4l6eh1BEV615b_LBGypE1vBPDinbIJ/pub?w=960)
 
