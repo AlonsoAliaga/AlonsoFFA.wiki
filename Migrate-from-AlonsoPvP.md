@@ -11,7 +11,7 @@ steps without skipping any step.
 
 ## 1️⃣ Backup AlonsoPvP folder
 Just in case something goes wrong, make a backup of your current AlonsoPvP folder.\
-It's located in `/plugins/AonsoPvP/`, just make a copy of the whole folder.
+It's located in `/plugins/AlonsoPvP/`, just make a copy of the whole folder.
 ## 2️⃣ Rename one to AlonsoFFA
 Rename the original or the copy folder to `AlonsoFFA`
 ## 3️⃣ Using [AlonsoLeaderboards](https://alonsoaliaga.com/AlonsoLeaderboards)?
