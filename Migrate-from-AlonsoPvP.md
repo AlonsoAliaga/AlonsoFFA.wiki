@@ -19,12 +19,12 @@ Our plugin AlonsoLeaderboards is compatible with AlonsoFFA too, however, some ch
 must be done in order to recognize the new leaderboards provided by the new plugin.
 
 Open `/plugins/AlonsoLeaderboards/` folder and do the following:
-+ If a file is named `apvp-xyz`, rename it to `affa-xyz`
++ If a file starts like `apvp-xyz`, rename it to `affa-xyz`
 + Search inside those files too and rename them too.
 + **💡 There shoudn't be files as AlonsoPvP/AlonsoFFA have native support.**
 
 Open `plugin/AlonsoLeaderboards/customize/` folder if exists:
-+ If a file is named `apvp-xyz`, rename it to `affa-xyz`
++ If a file starts like `apvp-xyz`, rename it to `affa-xyz`
 + Search inside those files too and rename them too.
 
 > ⚠️ **If it is `alonsopvp-xyz`, rename it to `alonsoffa-xyz`.**
